@@ -69,6 +69,9 @@ test('real staged build saves an English-first poem, updates indices, preserves 
   mkdirSync(join(repo,'poems/legacy'));writeFileSync(join(repo,'poems/legacy/af.md'),'# Legacy\n\nKeep me exact.');
   writeFileSync(join(repo,'poems/legacy/config.json'),'{}');writeFileSync(join(repo,'poems/legacy/af.html'),'<html><body><p>Keep me exact.</p></body></html>');
   writeFileSync(join(repo,'src/poemsData.json'),'[]');
+  mkdirSync(join(repo,'output/pdf'),{recursive:true});
+  const legacyPdf=Buffer.from('%PDF-1.4\ntransport fixture\n%%EOF\n');
+  writeFileSync(join(repo,'output/pdf/legacy.pdf'),legacyPdf);
   for(const name of ['scripts','node_modules'])symlinkSync(resolve(name),join(repo,name));
   const original=readFileSync(join(repo,'poems/legacy/af.md'));
   const calls: string[]=[];
@@ -77,6 +80,8 @@ test('real staged build saves an English-first poem, updates indices, preserves 
   const index=JSON.parse(readFileSync(join(repo,'src/poemsData.json'),'utf8'));
   assert.equal(index.filter((p:{id:string})=>p.id==='eendagsvlieg').length,1);
   assert.deepEqual(readFileSync(join(repo,'poems/legacy/af.md')),original);
+  assert.deepEqual(readFileSync(join(repo,'export/legacy/poem.pdf')),legacyPdf);
+  assert.match(readFileSync(join(repo,'export/legacy/afrikaans.html'),'utf8'),/href="poem.pdf" download/);
   assert.equal(existsSync(join(repo,'poems/eendagsvlieg/en.generated.md')),false);
   const html=readFileSync(join(repo,'export/eendagsvlieg/afrikaans.html'),'utf8');
   assert.match(html,/Toeligting/);assert.match(html,/Upaniṣad/);assert.match(html,/media\/o-image.png/);

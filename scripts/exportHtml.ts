@@ -19,6 +19,7 @@ import { join } from "path";
 import { getPoemMediaConfig } from "../engine/loadPoems.js";
 import { syncPoemMediaToPoemDir } from "../engine/syncPoemBundledMedia.js";
 import { getPoemIdsFilterFromEnv } from "../engine/poemIdsFilter.js";
+import { exportPoemPdf } from "../engine/poemPdf.js";
 
 /** If set (e.g. www.iandebeer.co.za), writes export/CNAME for GitHub Pages custom domain. */
 function writePagesCname() {
@@ -415,6 +416,7 @@ function main() {
       continue;
     }
 
+    exportPoemPdf(process.cwd(), id, outDir);
     exported++;
 
     if (existsSync(poemMedia)) {

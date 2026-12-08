@@ -43,6 +43,8 @@ export async function buildStage(repo: string, stage: string, draft: Draft, imag
   for (const [name, bytes] of Object.entries(publicationFiles(draft, image))) writeFileSync(join(poemDir, name), bytes);
   writeFileSync(join(imageDir, 'o-image.png'), image);
   for (const name of ['bio.md', 'o-photo.png']) if (existsSync(join(repo, name))) cpSync(join(repo, name), join(stage, name));
+  const pdfRoot = join(repo, 'output/pdf');
+  if (existsSync(pdfRoot)) cpSync(pdfRoot, join(stage, 'output/pdf'), { recursive: true });
   const validation = validatePoems(stage);
   if (validation.errors.length) throw new CuratorError(validation.errors.join('\n'));
   for (const script of ['convertPoemsToHtmlAndText.ts', 'generatePoemsData.ts', 'exportHtml.ts']) {

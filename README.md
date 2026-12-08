@@ -196,6 +196,20 @@ Videos are rendered at **1920×1080** at 30fps.
 
 ## AI-assisted ingestion in Ian's Poetry Curator
 
+### Complete publication from an agent
+
+Supply the poem text and an approved image and request **“Publish this poem”**.
+The repository's [Curator publication procedure](AGENTS.md) covers duplicate
+checks, metadata, the illustration, a visually reviewed A4 landscape PDF,
+generated web files, commit/push and verification of the existing GitHub Pages
+deployment. Missing approved assets must be attached before completing a poem.
+
+Store a reviewed PDF at `output/pdf/<id>.pdf`. `npm run pages:build` now copies
+it to `export/<id>/poem.pdf` and adds a download link to the exported language
+pages. PDFs are optional for legacy poems. The admin's **Save locally** button
+still only prepares local files; the agent completes the remaining publication
+steps when asked to publish.
+
 Run `npm run admin` and sign in at `http://localhost:3333/admin`. The **Add & review a poem** card extends the existing admin interface:
 
 1. **Submit:** paste Afrikaans or English, or import a UTF-8 `.md` / `.txt` file. The source title is extracted from a Markdown heading when omitted, and a lowercase ID is generated from the title. Enter the author and adjust metadata as needed. Keep commentary and background in the separate commentary fields; add citations with **Add reference**.
