@@ -148,6 +148,30 @@
     ]
   },
   {
+    "id": "as",
+    "config": {
+      "id": "as"
+    },
+    "af": [
+      "# As",
+      "As die wederkomswolke oor Valsbaai hang",
+      "en die laatmiddag son die Hangklip vang:",
+      "soveel stof tot dankbaarheid,",
+      "uit die stof van my verganklikheid;",
+      "híér lê ek my tuig nou neer",
+      "en mag ek híér weer tot moeder-aarde keer."
+    ],
+    "en": [
+      "# As",
+      "As die wederkomswolke oor Valsbaai hang",
+      "en die laatmiddag son die Hangklip vang:",
+      "soveel stof tot dankbaarheid,",
+      "uit die stof van my verganklikheid;",
+      "híér lê ek my tuig nou neer",
+      "en mag ek híér weer tot moeder-aarde keer."
+    ]
+  },
+  {
     "id": "blad-musiek",
     "config": {
       "titleAf": "Bladmusiek",
@@ -2507,6 +2531,48 @@
     ]
   },
   {
+    "id": "sirkelroete",
+    "config": {
+      "titleAf": "Sirkelroete",
+      "titleEn": "Circular Route",
+      "author": "Ian de Beer",
+      "image": "poems/sirkelroete/l-image.png",
+      "lineDuration": 5,
+      "linePause": 1,
+      "introDuration": 3,
+      "outroDuration": 5,
+      "id": "sirkelroete"
+    },
+    "af": [
+      "# Sirkelroete",
+      "Hier’s ek weer op dieselfde plek –",
+      "die ou gebaande roete –",
+      "alles so bekend, maar tog ’n nuwe ek.",
+      "Elke tree nuut onder my voete –",
+      "die stap vir stap ontvou van my lewenskringloop;",
+      "die weer en weer se terugkeer",
+      "in ’n kwantumveld deur persepsie ontknoop.",
+      "Terug na die begin sonder om, ooit om te draai,",
+      "soos die Riemann zeta-funksie se spiraal;",
+      "dieselfde oorsprong –",
+      "oor en oor – sonder om ooit te herhaal."
+    ],
+    "en": [
+      "# Sirkelroete",
+      "Hier’s ek weer op dieselfde plek –",
+      "die ou gebaande roete –",
+      "alles so bekend, maar tog ’n nuwe ek.",
+      "Elke tree nuut onder my voete –",
+      "die stap vir stap ontvou van my lewenskringloop;",
+      "die weer en weer se terugkeer",
+      "in ’n kwantumveld deur persepsie ontknoop.",
+      "Terug na die begin sonder om, ooit om te draai,",
+      "soos die Riemann zeta-funksie se spiraal;",
+      "dieselfde oorsprong –",
+      "oor en oor – sonder om ooit te herhaal."
+    ]
+  },
+  {
     "id": "stamboom",
     "config": {
       "titleAf": "stamboom",
@@ -2839,6 +2905,45 @@
       "bo aronskelk se wit,",
       "is die berg, in amber bruin",
       "as 'n strak fraktaal geëts"
+    ]
+  },
+  {
+    "id": "teen-woordig",
+    "config": {
+      "titleAf": "Teen-woordig",
+      "titleEn": "Present",
+      "author": "Ian de Beer",
+      "image": "poems/teen-woordig/l-image.png",
+      "lineDuration": 5,
+      "linePause": 1,
+      "introDuration": 3,
+      "outroDuration": 5,
+      "date": "2026-12-08",
+      "id": "teen-woordig"
+    },
+    "af": [
+      "# Teen-woordig",
+      "> “The most precious gift we can offer anyone is our attention.”",
+      "> — Thích Nhất Hạnh, *Living Buddha, Living Christ*",
+      "om te sien, dit waarna ek kyk",
+      "om te luister na dit wat ek hoor",
+      "te voel waaraan ek vat",
+      "te smaak wat ek proe",
+      "en te ruik, o om te ruik...",
+      "vir jou, in die holte van jou nek",
+      "— Ian de Beer, 8 Desember 2026"
+    ],
+    "en": [
+      "# Teen-woordig",
+      "> “The most precious gift we can offer anyone is our attention.”",
+      "> — Thích Nhất Hạnh, *Living Buddha, Living Christ*",
+      "om te sien, dit waarna ek kyk",
+      "om te luister na dit wat ek hoor",
+      "te voel waaraan ek vat",
+      "te smaak wat ek proe",
+      "en te ruik, o om te ruik...",
+      "vir jou, in die holte van jou nek",
+      "— Ian de Beer, 8 Desember 2026"
     ]
   },
   {

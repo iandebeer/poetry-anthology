@@ -2,9 +2,10 @@
   "titleAf": "Teen-woordig",
   "titleEn": "Present",
   "author": "Ian de Beer",
-  "image": "poems/teen-woordig/media/o-image.png",
+  "image": "poems/teen-woordig/l-image.png",
   "lineDuration": 5,
   "linePause": 1,
   "introDuration": 3,
-  "outroDuration": 5
+  "outroDuration": 5,
+  "date": "2026-12-08"
 }
