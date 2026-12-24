@@ -4,8 +4,8 @@ Wanneer die opkomsposisie van die son,
 soos hy daagliks kruip oor die horison,
 en die skadu op die sonwyser teen die middaguur,
 as ek sit om dit aandagtig te betuur,
-tydelik verpoos – kortstondig stagneer –
-in hul eindelose ossillasie
+hoe die son oënskynlik verpoos – kortstondig stagneer –
+in sy eindelose ossillasie
 tussen twee punte van ommekeer,
 dan bied dit vir my ’n oomblik vir meditasie,
 ’n geleentheid om stil te reflekteer:
