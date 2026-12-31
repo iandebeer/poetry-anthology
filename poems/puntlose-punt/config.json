@@ -1,0 +1,22 @@
+{
+  "titleAf": "Puntlose punt",
+  "titleEn": "",
+  "author": "Ian de Beer",
+  "image": "poems/puntlose-punt/o-image.png",
+  "lineDuration": 5,
+  "linePause": 1,
+  "introDuration": 3,
+  "outroDuration": 5,
+  "date": "2026-12-31",
+  "curator": {
+    "version": 1,
+    "sourceLanguage": "af",
+    "metadataHash": "2ad74d9eb46d8f91485de17a3296db3dedc5f9835e15b3cc9b23de77f4d45ba3",
+    "originalHash": "9405d290aa550d94c947dd6302ee41a917bc6095e3dbcaaf306f436295eaf922",
+    "imageHash": "a828f6096a81fa92c2a01ba94508f2079b70e951f01ba1f82dedb690de09539c",
+    "approvedFiles": {
+      "af.md": "9405d290aa550d94c947dd6302ee41a917bc6095e3dbcaaf306f436295eaf922",
+      "references.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  }
+}
